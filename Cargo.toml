@@ -10,6 +10,10 @@ keywords = ["autumn", "mqtt", "iot", "messaging", "plugin"]
 categories = ["web-programming", "network-programming"]
 exclude = [".github/", "docs/", "CLAUDE.md", "clippy.toml", "proptest-regressions/"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [dependencies]
 # No default features: the host app selects the Autumn features.
 autumn-web = { version = ">=0.11, <0.12", default-features = false }
