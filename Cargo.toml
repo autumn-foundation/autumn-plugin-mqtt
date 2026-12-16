@@ -16,7 +16,7 @@ members = [".", "xtask"]
 
 [dependencies]
 # No default features: the host app selects the Autumn features.
-autumn-web = { version = ">=0.11, <0.12", default-features = false }
+autumn-web = { version = ">=0.12, <0.13", default-features = false }
 axum = { version = "0.8", default-features = false }
 http = "1"
 rumqttc = { version = "0.25", default-features = false, features = ["use-rustls"] }
